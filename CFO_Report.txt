@@ -1,0 +1,21 @@
+
+ZIPTTO NIGHT OWL – CFO REPORT
+
+Executive Summary:
+Night operations generate promising demand and customer retention,
+but current calculations indicate negative contribution margins.
+
+Key Findings:
+Night contribution margin: Rs. -21.52/order
+Day contribution margin: Rs. 97.17/order
+Night repeat rate: 85.72%
+Night on-time delivery: 80.31%
+Night refund rate: 3.75%
+Free delivery experiment lift: 14.85%
+
+Recommendation:
+Optimize night operating costs, especially in Hyderabad and Gurugram.
+Improve refund management and rider allocation before expanding operations.
+
+Note: Validate refund allocation and store-night cost calculations
+before treating these figures as final.
